@@ -8,3 +8,7 @@ they are 'free'. since our contract are running on dappchain,and it was deployed
 and you have free 5000 bandwidth every day. for airdrop/vote, it will cost you several hundred bandwidth, contract will cover all energy cost. you can find a sample transaction [here](https://dappchain.tronscan.org/#/transaction/bbd781f9355dbbfa34a98f73d1b4412ba44531f2ccc04eb5f1c48a3ae38679fc).
 # 4. why should I get airdrop again?
 usually, you are active in mainchain, but not in dappchain. they are like your two different wallets. we only support on dappchain,since mainchain is too costly.you can only claim airdrop once.
+# 5 how to get reward?
+there are two kinds of reward per block. 
+   1. ONLY after you vote, you can get reward 4VOTEIT/block or ~28800VOTEIT/day depending on your percentage of votes.  
+   2. ONLY after you created entry. you can get reward  4VOTEIT/block or ~28800VOTEIT/day depending on your percentage of received votes(excluding your own)
