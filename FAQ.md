@@ -12,8 +12,9 @@ usually, you are active in mainchain, but not in dappchain. they are like your t
 there are two kinds of reward per block. 
    1. ONLY after you vote, you can get reward 4VOTEIT/block or ~28800VOTEIT/day depending on your percentage of votes.  
    2. ONLY after you created entry. you can get reward  4VOTEIT/block or ~28800VOTEIT/day depending on your percentage of received votes(excluding your own)
-# should I claim reward frequently?
-YES. but with an asumption:total votes keep increasing
+# 6 should I claim reward frequently?
+YES. but with an asumption:total votes keep increasing...
+
 for example:  you voted 100, and total vote is 1000. then your percentage is 10. your estimated rewards is 10% of vote rewards.
 but the reward will be settled only when you claim it or vote changes. at that time:
    1. if total vote increase to 2000, then you can only get 5 percent of rewards of that period.
