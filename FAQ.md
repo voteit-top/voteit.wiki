@@ -19,3 +19,12 @@ for example:  you voted 100, and total vote is 1000. then your percentage is 10.
 but the reward will be settled only when you claim it or vote changes. at that time:
    1. if total vote increase to 2000, then you can only get 5 percent of rewards of that period.
    2. conversely, if total vote decreses to 500, then you can get 20% of rewards of that period.
+# 7 how to exchange VOTEIT?
+From 1st,FEB 2021, VOTEIT is exchangable ONLY on [VOTEIT.top](www.voteit.top/#dex) based on smart contract.
+you can only exchange VOTEIT to TRX, all prices on the page is based on TRX.e.g: 0.0001 means 0.0001TRX.
+you can buy/sell VOTEIT with specified price, smart contract will try to match your order. if your order cannot fully matched, it will create a new order.let me show a example:
+supposing there are two buy orders: 
+1. BUY 100 VOTEIT with price:0.0001. 
+2. BUY 100 VOTEIT with price:0.0002.
+now, you want to sell 200 VOTEIT with price 0.00015. the result will be:
+dealed: 100 VOTEIT with price:0.0002  then new sell order created with price:0.00015 and amount:100.
