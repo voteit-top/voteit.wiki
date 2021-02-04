@@ -10,8 +10,8 @@ and you have free 5000 bandwidth every day. for airdrop/vote, it will cost you s
 usually, you are active in mainchain, but not in dappchain. they are like your two different wallets. we only support on dappchain,since mainchain is too costly.you can only claim airdrop once.
 # 5 how to get reward?
 there are two kinds of reward per block. 
-   1. ONLY after you vote, you can get reward 4VOTEIT/block or ~28800VOTEIT/day depending on your percentage of votes.  
-   2. ONLY after you created entry. you can get reward  4VOTEIT/block or ~28800VOTEIT/day depending on your percentage of received votes(excluding your own)
+   1. ONLY after you vote, you can get reward 4VOTEIT/block or ~115200VOTEIT/day depending on your percentage of votes.  
+   2. ONLY after you created entry. you can get reward  4VOTEIT/block or ~115200VOTEIT/day depending on your percentage of received votes(excluding your own)
 # 6 should I claim reward frequently?
 YES. but with an asumption:total votes keep increasing...
 
