@@ -31,4 +31,4 @@ dealed: 100 VOTEIT with price:0.0002  then new sell order created with price:0.0
 # 8 sign in rewards
 consecutive signin can get more rewards, from day 1 to day 15,rewards are different.
 [5,10,15,20,25,30,50,10,15,20,25,30,35,60,100]
-If the time interval between two signins is greater than 23 hours and less than 48 hours, these logins are considered consecutive.otherwise reset 
+If the time interval between two signins is greater than 12 hours and less than 48 hours, these logins are considered consecutive.otherwise reset 
