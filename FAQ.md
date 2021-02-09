@@ -29,6 +29,5 @@ supposing there are two buy orders:
 now, you want to sell 200 VOTEIT with price 0.00015. the result will be:
 dealed: 100 VOTEIT with price:0.0002  then new sell order created with price:0.00015 and amount:100.
 # 8 sign in rewards
-consecutive signin can get more rewards, from day 1 to day 15,rewards are different.
-[5,10,15,20,25,30,50,10,15,20,25,30,35,60,100]
-If the time interval between two signins is greater than 12 hours and less than 48 hours, these logins are considered consecutive.otherwise reset 
+consecutive signin can get more rewards,rewards are different from day 1 to day 15:[5,10,15,20,25,30,50,10,15,20,25,30,35,60,100]
+If the time interval between two signins is greater than 12 hours and less than 48 hours, these logins are considered consecutive.otherwise reset as first signin. Due to technical limitation, you have to click 'signin rewards' and trigger smart contract via Tronlink to indicate your signin.
