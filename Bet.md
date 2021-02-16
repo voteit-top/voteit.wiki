@@ -9,12 +9,21 @@ Block ID (block hash) of every block.like:"blockID":"0000000001a6b073cab4f0fe90d
 4. TRI-D means L5BID is ending with three identical contiguous characters.(eg:bbb,aaa,000,666)
 5. QUA-D means L5BID is ending with four identical contiguous characters.(eg:bbbb,aaaa,2222,3333)
 6. FIVE-D means L5BID is five identical contiguous characters.(eg:eeeee,aaaaa,22222,33333)
-## Probability
+## Probability and odds
 we assume L5BID is random completely.
-1. ODD: 1/2
-2. EVEN: 1/2
-3. TWIN-D: 1/16
-4. TRI-D: 1/256
-5. QUA-D: 1/4096
-6. FIVE-D: 1/65536
+1. ODD: 1/2, so odds is 2:1
+2. EVEN: 1/2, so odds is 2:1
+3. TWIN-D: 1/16, so odds is 16:1
+4. TRI-D: 1/256, so odds is 256:1
+5. QUA-D: 1/4096, so odds is 4096:1
+6. FIVE-D: 1/65536, so odds is 65536:1
+eg: if you bet TWIN-D with amount 1 VOTEIT, if you win, you will get 16VOTEIT. 
+## Batch
+instead of beting on only one block, 'batch' help you bet multiply contiguous block with same strategy.
+## how it works?
+1. you must specify your bet amount of VOTEIT.
+2. you must opt for mode to bet.
+3. specify Batch(default:1, max:5)
+4. commit your bet via tronlink.
+NOTE: your bet wont be linked with blockid where you commited.but it will be linked to next 1~5 blocks to avoid cheating.
 
