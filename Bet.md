@@ -19,11 +19,19 @@ we assume L5BID is random completely.
 6. FIVE-D: 1/65536, so odds is 65536:1
 eg: if you bet TWIN-D with amount 1 VOTEIT, if you win, you will get 16VOTEIT. 
 ## Batch
-instead of beting on only one block, 'batch' help you bet multiply contiguous block with same strategy.
+instead of beting on only one block, 'batch' help you bet multiple contiguous block with same strategy.
 ## how it works?
 1. you must specify your bet amount of VOTEIT.
 2. you must opt for mode to bet.
 3. specify Batch(default:1, max:5)
 4. commit your bet via tronlink.
-NOTE: your bet wont be linked with blockid where you commited.but it will be linked to next 1~5 blocks to avoid cheating.
+
+NOTE: your bet wont be linked with block where you commited.but it will be linked to next 1~5 blocks to avoid cheating.
+## how about blockhash cheating? 
+In TRON network, SR has the ability to change blockhash when it package transactions in theroy. but as you know there are 27 SRs to package transactions in turn. let's think several facts:
+1. if SR do the fact of manipulating blockhash, that will lost his credibility.
+2. normal users cannot control SR.
+3. Even as a SR, he cannot guarantee his bet will be linked to the block which will be assigned to him to package.
+
+so, our conclusion: blockhash cheating is possible, but it will not happen.
 
