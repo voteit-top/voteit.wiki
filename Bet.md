@@ -32,6 +32,7 @@ In TRON network, SR has the ability to change blockhash when it package transact
 1. if SR do the fact of manipulating blockhash, that will lost his credibility.
 2. normal users cannot control SR.
 3. Even as a SR, he cannot guarantee his bet will be linked to the block which will be assigned to him to package.
+4. gain is not so big. 
 
 so, our conclusion: blockhash cheating is possible, but it will not happen.
 
