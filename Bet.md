@@ -42,5 +42,5 @@ so, our conclusion: blockhash cheating is possible, but it will not happen.
 Due to technical limitation,  the contract cannot transfer bonus automaticly. so user have to claim bonus when the block number arrives.
 if use doesn't claim bonus in 255 blocks,  the bonuse will lost. 
 usually, VOTEIT webset will show you the result of your bets. the button will beat, you should click 'check bonus' to claim your bonus.
-but if expericing network timeout, the results may not be updated in time. in this case, you needn't wait the button to beat, you can click the 'check bonus' button when your betting block number arrives. (3 seconds/block in tron network)
+but if expericing network timeout, the results may not be updated in time. in this case, you needn't wait the button to beat, you can click the 'check bonus' button when your betted block number arrives. (3 seconds/block in tron network)
 
