@@ -1,10 +1,10 @@
 # introduction
 The Bet game is based on smart contract of TRON network. it can only use VOTEIT to bet. to simplify the logic, we currently support only a few modes.
-but all modes are 100% fair in a mathematics point of view. this is only for fun, for increasing liquidility of VOTEIT,good luck :)
+but all modes are 100% fair in a mathematics point of view. Unlike traditional casino games, which seeks to win profit.this is only for fun, for increasing liquidility of VOTEIT,good luck :)
 # what to bet?
-Block ID (block hash) of every block.like:"blockID":"0000000001a6b073cab4f0fe90d687c50dfeab80e56d889480c0071c351f4ba3". you can get lastest block by accessing: https://sun.tronex.io/wallet/getnowblock
+Block ID (block hash) of future block.like:"blockID":"0000000001a6b073cab4f0fe90d687c50dfeab80e56d889480c0071c351f4ba3". you can get lastest block by accessing: https://sun.tronex.io/wallet/getnowblock
 
-all bet modes are based on the last 5 characters of Block ID, we name it as L5BID for easy description.
+all bet modes are based on the last 5 characters of Block ID, we name it as L5BID for easy description. While you are reading this, the block number keeps increasing, you cannot bet on existing block, you can only bet on future block.
 ## Support modes
 1. ODD  means L5BID is ending with ODD character:(1,3,5,7,9,b,d,f)
 2. EVEN  means L5BID is ending with ODD character:(0,2,4,6,8,a,c,e)
@@ -21,21 +21,26 @@ we assume L5BID is random completely.
 5. QUA-D: 1/4096, so odds is 4096:1
 6. FIVE-D: 1/65536, so odds is 65536:1
 eg: if you bet TWIN-D with amount 1 VOTEIT, if you win, you will get 16VOTEIT. 
-## Batch
-instead of beting on only one block, 'batch' help you bet multiple contiguous block with same strategy.
+## what is 'Batch'?
+instead of beting on only one block, 'batch' help you bet multiple contiguous block with same strategy.so far, the max acceptable batch is 5.
 ## how it works?
 1. you must specify your bet amount of VOTEIT.
 2. you must opt for mode to bet.
 3. specify Batch(default:1, max:5)
 4. commit your bet via tronlink.
 
-NOTE: your bet wont be linked with block where you commited.but it will be linked to next 1~5 blocks to avoid cheating.
+NOTE: your bet wont be bound with block where you commited.but it will be bound to next 1~5 blocks to avoid cheating.
 ## how about blockhash cheating? 
 In TRON network, SR has the ability to change blockhash when it package transactions in theroy. but as you know there are 27 SRs to package transactions in turn. let's think several facts:
 1. if SR do the fact of manipulating blockhash, that will lost his credibility.
 2. normal users cannot control SR.
-3. Even as a SR, he cannot guarantee his bet will be linked to the block which will be assigned to him to package.
-4. gain is not so big. 
+3. Even as a SR, he cannot guarantee his bet will be bound to the block which will be assigned to him to package.
+4. gain is not so bigger than lost. 
 
 so, our conclusion: blockhash cheating is possible, but it will not happen.
+## check bonus
+Due to technical limitation,  the contract cannot transfer bonus automaticly. so user have to claim bonus when the block number arrives.
+if use doesn't claim bonus in 255 blocks,  the bonuse will lost. 
+usually, VOTEIT webset will show you the result of your bets. the button will beat, you should click 'check bonus' to claim your bonus.
+but if expericing network timeout, the results may not be updated in time. in this case, you needn't wait the button to beat, you can click the 'check bonus' button when your betting block number arrives. (3 seconds/block in tron network)
 
