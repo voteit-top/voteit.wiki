@@ -12,16 +12,18 @@ L5BID (last 5 characters of block ID)
 3. TWIN-D means L5BID is ending with Two identical contiguous characters.(eg:aa,11,00,33)
 4. TRI-D means L5BID is ending with three identical contiguous characters.(eg:bbb,aaa,000,666)
 5. QUA-D means L5BID is ending with four identical contiguous characters.(eg:bbbb,aaaa,2222,3333)
-6. FIVE-D means L5BID is five identical contiguous characters.(eg:eeeee,aaaaa,22222,33333)
+6. FIVE-D means L5BID is ending with five identical contiguous characters.(eg:eeeee,aaaaa,22222,33333)
 ## Probability and odds
 we assume L5BID is random completely.
-1. ODD: 1/2, so odds is 2:1
-2. EVEN: 1/2, so odds is 2:1
-3. TWIN-D: 1/16, so odds is 16:1
-4. TRI-D: 1/256, so odds is 256:1
-5. QUA-D: 1/4096, so odds is 4096:1
-6. FIVE-D: 1/65536, so odds is 65536:1
+1. ODD: 1/2, so bet 1 win 2
+2. EVEN: 1/2, so bet 1 win 2
+3. TWIN-D: 1/16, so bet 1 win 16
+4. TRI-D: 1/256, so bet 1 win 256(rare)
+5. **QUA-D**: 1/4096, so bet 1 win 4096 (very rare)
+6. **FIVE-D**: 1/65536, so bet 1 win 65536(extemely rare)
+
 eg: if you bet TWIN-D with amount 1 VOTEIT, if you win, you will get 16VOTEIT. 
+
 ## what is 'Batch'?
 instead of beting on only one block, 'batch' help you bet multiple contiguous block with same strategy.so far, the max acceptable batch is 5.
 ## how it works?
@@ -29,6 +31,9 @@ instead of beting on only one block, 'batch' help you bet multiple contiguous bl
 2. you must opt for mode to bet.
 3. specify Batch(default:1, max:5)
 4. commit your bet via tronlink.
+5. wait for your block to come.
+6. check bonus if you win.(**if you dont check, you will lost your reward**)
+7. if you dont win, 'check bonus' will clear your bets.
 
 NOTE: your bet wont be bound with block where you commited.but it will be bound to next 1~5 blocks to avoid cheating.
 ## how about blockhash cheating? 
@@ -41,7 +46,7 @@ In TRON network, SR has the ability to change blockhash when it package transact
 so, our conclusion: blockhash cheating is possible, but it will not happen.
 ## check bonus
 Due to technical limitation,  the contract cannot transfer bonus automaticly. so user have to claim bonus when the block number arrives.
-if use doesn't claim bonus in 255 blocks,  the bonuse will lost. 
+if use doesn't claim bonus in 255 blocks,  **you bonus will lost**. 
 usually, VOTEIT webset will show you the result of your bets. the button will beat, you should click 'check bonus' to claim your bonus.
 but if expericing network timeout, the results may not be updated in time. in this case, you needn't wait the button to beat, you can click the 'check bonus' button when your betted block number arrives. (3 seconds/block in tron network)
 
