@@ -6,8 +6,9 @@ Block ID (block hash) of future block.like:"blockID":"0000000001a6b073cab4f0fe90
 
 all bet modes are based on the last 5 characters of Block ID, we name it as L5BID for easy description. While you are reading this, the block number keeps increasing, you cannot bet on existing block, you can only bet on future block.
 ## Support modes
-1. ODD  means L5BID is ending with ODD character:(1,3,5,7,9,b,d,f)
-2. EVEN  means L5BID is ending with ODD character:(0,2,4,6,8,a,c,e)
+L5BID (last 5 characters of block ID)
+1. ODD  means L5BID is ending with characters:(1,3,5,7,9,b,d,f)
+2. EVEN  means L5BID is ending with characters:(0,2,4,6,8,a,c,e)
 3. TWIN-D means L5BID is ending with Two identical contiguous characters.(eg:aa,11,00,33)
 4. TRI-D means L5BID is ending with three identical contiguous characters.(eg:bbb,aaa,000,666)
 5. QUA-D means L5BID is ending with four identical contiguous characters.(eg:bbbb,aaaa,2222,3333)
