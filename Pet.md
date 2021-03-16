@@ -19,3 +19,8 @@ Saphore,Ruby, Diamond. they own 16,256,4096 powers respectively. you can only bu
 You dont have to feed you pet, since they are not normal pet :). but if you feed them, they can increase power by 1 every 12 hours, and cost your 5VOTEIT.
 # Bind Gem to Pet
 You can bind you gem to your pet, then your pet will own the power of gem. Note:when your pet is bought, that will includes all binded gems.
+# Pet bonus
+Pet system will send bonus to pet owner based on percentage of sum of pets power. currently, total bonus is: 2 VOTEIT per block
+bonus will be sent when your pet power changes.
+
+
